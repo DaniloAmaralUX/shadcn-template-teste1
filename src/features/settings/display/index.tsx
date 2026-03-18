@@ -4,8 +4,8 @@ import { DisplayForm } from './display-form'
 export function SettingsDisplay() {
   return (
     <ContentSection
-      title='Display'
-      desc="Turn items on or off to control what's displayed in the app."
+      title='Exibicao'
+      desc='Ative ou desative itens para controlar o que e exibido no app.'
     >
       <DisplayForm />
     </ContentSection>

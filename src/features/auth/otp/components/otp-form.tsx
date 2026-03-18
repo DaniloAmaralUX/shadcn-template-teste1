@@ -24,8 +24,8 @@ import {
 const formSchema = z.object({
   otp: z
     .string()
-    .min(6, 'Please enter the 6-digit code.')
-    .max(6, 'Please enter the 6-digit code.'),
+    .min(6, 'Por favor, informe o codigo de 6 digitos.')
+    .max(6, 'Por favor, informe o codigo de 6 digitos.'),
 })
 
 type OtpFormProps = React.HTMLAttributes<HTMLFormElement>
@@ -64,7 +64,7 @@ export function OtpForm({ className, ...props }: OtpFormProps) {
           name='otp'
           render={({ field }) => (
             <FormItem>
-              <FormLabel className='sr-only'>One-Time Password</FormLabel>
+              <FormLabel className='sr-only'>Codigo de uso unico</FormLabel>
               <FormControl>
                 <InputOTP
                   maxLength={6}
@@ -92,7 +92,7 @@ export function OtpForm({ className, ...props }: OtpFormProps) {
           )}
         />
         <Button className='mt-2' disabled={otp.length < 6 || isLoading}>
-          Verify
+          Verificar
         </Button>
       </form>
     </Form>

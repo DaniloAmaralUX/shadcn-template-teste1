@@ -1,5 +1,7 @@
 import { Link } from '@tanstack/react-router'
 import { Menu, X } from 'lucide-react'
+import { Logo } from '@/assets/logo'
+import { appIdentity } from '@/features/epi/data/mock'
 import { cn } from '@/lib/utils'
 import {
   SidebarMenu,
@@ -21,12 +23,17 @@ export function AppTitle() {
         >
           <div>
             <Link
-              to='/'
+              to='/dashboard'
               onClick={() => setOpenMobile(false)}
-              className='grid flex-1 text-start text-sm leading-tight'
+              className='flex flex-1 items-center gap-3 text-start'
             >
-              <span className='truncate font-bold'>Shadcn-Admin</span>
-              <span className='truncate text-xs'>Vite + ShadcnUI</span>
+              <Logo className='size-8 text-primary' />
+              <span className='grid text-sm leading-tight'>
+                <span className='truncate font-bold'>{appIdentity.name}</span>
+                <span className='truncate text-xs text-muted-foreground'>
+                  {appIdentity.subtitle}
+                </span>
+              </span>
             </Link>
             <ToggleSidebar />
           </div>
@@ -58,7 +65,7 @@ function ToggleSidebar({
     >
       <X className='md:hidden' />
       <Menu className='max-md:hidden' />
-      <span className='sr-only'>Toggle Sidebar</span>
+      <span className='sr-only'>Alternar barra lateral</span>
     </Button>
   )
 }

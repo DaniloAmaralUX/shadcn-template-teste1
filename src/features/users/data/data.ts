@@ -23,12 +23,12 @@ export const roles = [
     icon: UserCheck,
   },
   {
-    label: 'Manager',
+    label: 'Gerente',
     value: 'manager',
     icon: Users,
   },
   {
-    label: 'Cashier',
+    label: 'Caixa',
     value: 'cashier',
     icon: CreditCard,
   },
